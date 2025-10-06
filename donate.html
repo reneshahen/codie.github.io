@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - C.O.D.i.E.</title>
+    <link rel="stylesheet" href="impact-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f3f4f6;
+            color: #374151;
+        }
+        .font-sans {
+            font-family: 'Poppins', sans-serif;
+        }
+        .container {
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 1rem;
+        }
+        .bg-codie-purple { background-color: #800080; }
+        .text-codie-gold { color: #FFD700; }
+        .bg-codie-teal { background-color: #008080; }
+        .rounded-3xl { border-radius: 1.5rem; }
+        .rounded-full { border-radius: 9999px; }
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+        .cta-button {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+
+<!-- Navigation Bar -->
+<nav class="bg-white p-4 shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center">
+        <a href="index.html" class="text-xl font-bold text-codie-purple">C.O.D.i.E.</a>
+        <div class="space-x-4">
+            <a href="about.html" class="text-gray-600 hover:text-codie-teal">About Us</a>
+            <a href="programs.html" class="text-gray-600 hover:text-codie-teal">Programs</a>
+            <a href="impact.html" class="text-gray-600 hover:text-codie-teal">Impact</a>
+            <a href="get_involved.html" class="text-gray-600 hover:text-codie-teal">Get Involved</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header class="container mx-auto mt-8 p-6 md:p-16 bg-codie-purple text-white text-center rounded-3xl shadow-lg">
+    <div class="flex flex-col items-center">
+        <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-4 tracking-tighter">
+            Your Support Changes Lives
+        </h1>
+        <p class="text-lg md:text-xl font-light max-w-3xl mx-auto">
+            Every donation, no matter the size, helps us provide scholarships, technology, and mentorship to empower the next generation of engineers.
+        </p>
+    </div>
+</header>
+
+<div class="container mx-auto mt-12 p-6 md:p-12 bg-white rounded-3xl shadow-lg">
+    <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-codie-purple mb-4 font-sans">
+            Make a One-Time or Recurring Donation
+        </h2>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+            Your secure donation will directly support our mission and provide a life-changing experience for a deserving student.
+        </p>
+    </div>
+
+    <!-- Placeholder for donation form/buttons -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="p-6 bg-gray-50 rounded-2xl shadow-sm text-center">
+            <h3 class="text-2xl font-bold text-codie-teal mb-4">One-Time Donation</h3>
+            <p class="text-gray-600 mb-6">Contribute a single gift to support our cause today.</p>
+            <button class="bg-codie-purple text-white py-3 px-8 rounded-full font-bold cta-button">
+                Donate Now
+            </button>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-2xl shadow-sm text-center">
+            <h3 class="text-2xl font-bold text-codie-teal mb-4">Monthly Giving</h3>
+            <p class="text-gray-600 mb-6">Become a sustaining partner with a recurring monthly donation.</p>
+            <button class="bg-codie-purple text-white py-3 px-8 rounded-full font-bold cta-button">
+                Become a Monthly Donor
+            </button>
+        </div>
+    </div>
+
+    <div class="text-center mt-12">
+        <h3 class="text-2xl font-bold text-codie-purple mb-4 font-sans">
+            Other Ways to Give
+        </h3>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-6">
+            Looking to partner in a different way? We also offer corporate sponsorship opportunities and more.
+        </p>
+        <a href="get_involved.html" class="inline-block bg-codie-teal text-white py-3 px-8 rounded-full font-bold cta-button">
+            Explore Other Ways to Give
+        </a>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-12 mt-12">
+    <div class="container mx-auto text-center md:text-left">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold mb-4">C.O.D.i.E.</h3>
+                <p class="text-gray-400">
+                    Empowering the next generation of Black American female tech leaders through mentorship and hands-on coding.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                <ul class="space-y-2">
+                    <li><a href="apply.html" class="hover:text-codie-teal">Apply Now</a></li>
+                    <li><a href="get_involved.html" class="hover:text-codie-teal">Support Our Mission</a></li>
+                    <li><a href="about.html" class="hover:text-codie-teal">About C.O.D.i.E.</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4">Contact</h3>
+                <p class="text-gray-400">
+                    Email: your_email@example.com
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
